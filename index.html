@@ -1,21 +1,77 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CloseFeed support</title>
-<style>body{font:17px/1.6 -apple-system,system-ui,sans-serif;max-width:38rem;margin:0 auto;padding:3rem 1.25rem;color:#1c1c1a;background:#fff}h1{line-height:1.2}h2{font-size:1.15rem;margin-top:2rem}a{color:#173d2e}@media(prefers-color-scheme:dark){body{color:#eee;background:#141513}a{color:#9fd3b9}}</style>
-</head><body>
-<h1>CloseFeed support</h1>
-<p>CloseFeed is an iPhone app for using Instagram's website without the Reels feed, the Explore grid or suggested posts.</p>
-<p>Need help? Email <a href="mailto:closefeedsocial@gmail.com">closefeedsocial@gmail.com</a>. Include your iPhone model and what you were doing.</p>
-<h2>I can't log in</h2>
-<p>Login happens on Instagram's own website. If Instagram asks for a security check, finish it and try again. If it keeps returning you to the login page, check whether the same account can log in at instagram.com in Safari. If that fails too, Instagram is blocking the login, and waiting a day or two may help.</p>
-<h2>Something I wanted hidden is showing</h2>
-<p>Instagram changes its website from time to time. Pull down on the home feed to refresh, then check for a CloseFeed update. If it is still there, email us a description.</p>
-<h2>The feed jumped or reloaded</h2>
-<p>Open Settings, then Problem log, and use the share button to send it to us. It holds no usernames, posts or messages.</p>
-<h2>How do I remove my login?</h2>
-<p>Open Settings and tap Sign out. Deleting the app removes everything it stored. This does not delete your Instagram account.</p>
-<h2>How do I report a post or person?</h2>
-<p>Use the More options button on the post or profile. Reports go to Instagram, which runs the service.</p>
-<p>CloseFeed is an independent app. It is not made by, endorsed by or connected to Instagram or Meta. Instagram is a trademark of Meta Platforms, Inc.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CloseFeed: Instagram without the Reels feed</title>
+<meta name="description" content="Use the Instagram account you already have, without the Reels feed, the Explore grid or suggested posts. Free on iPhone.">
+<meta name="theme-color" content="#ffffff"><link rel="icon" href="/get/icon.png">
+<link rel="canonical" href="https://closefeedsocial.com/">
+<style>
+:root{--taupe:#dcd1c4;--ink:#1c1c1a;--soft:#4f4b45;--white:#fff}
+*{box-sizing:border-box;margin:0}
+html{background:var(--white);color:var(--ink);color-scheme:light;-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.5 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;min-height:100svh}
+section{padding:2.5rem 1.5rem}
+.hero{padding-top:1.25rem;padding-bottom:2rem}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:650;margin-bottom:1.75rem}
+.brand a{margin-left:auto;color:var(--ink);font-weight:500;font-size:1rem;padding:.6rem 0}
+.brand img{width:2.25rem;height:2.25rem;border-radius:.55rem}
+h1{font-size:clamp(2.45rem,11.2vw,4.25rem);line-height:1.02;letter-spacing:-.035em;font-weight:760;text-wrap:balance}
+.lede{margin:1rem 0 1.5rem;font-size:1.1875rem;line-height:1.42;max-width:27rem}
+.get{display:block;text-align:center;background:var(--ink);color:var(--white);text-decoration:none;font-weight:650;font-size:1.125rem;padding:1.05rem 1.5rem;border-radius:1rem;max-width:27rem}
+.get:active{background:#3a3935}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:.3rem}
+.get:focus-visible{border-radius:1rem}
+.note{margin-top:.75rem;font-size:.9375rem;color:var(--soft);max-width:27rem}
+.demo{text-align:center;background:var(--taupe);padding-top:1.5rem}
+.scene{font-size:1.5rem;line-height:1.15;letter-spacing:-.02em;font-weight:720;min-height:2.3em;display:flex;align-items:end;justify-content:center;margin-bottom:1rem}
+.demo video{display:block;width:min(17.5rem,76vw);height:auto;aspect-ratio:584/1242;margin:0 auto;border-radius:14.1%/6.63%;background:#0c0c0c}
+.facts{display:grid;gap:1.5rem}
+.facts p{max-width:34rem}
+h2{font-size:1.25rem;letter-spacing:-.015em;line-height:1.25;margin-bottom:.25rem}
+footer{padding:0 1.5rem calc(2rem + env(safe-area-inset-bottom));font-size:.875rem;color:var(--soft)}
+footer p{max-width:38rem}footer nav{margin-top:.25rem;display:flex;gap:1.25rem}
+footer a{color:var(--ink);padding:.6rem 0}
+@media(min-width:48rem){
+ main{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:auto 1fr}
+ .hero,.facts,footer{padding-left:max(2.5rem,calc(50vw - 34rem))}
+ .hero{padding-top:3rem}
+ .demo{grid-column:2;grid-row:1/span 2;padding-top:3rem}
+}
+</style></head><body>
+<main>
+<section class="hero">
+ <p class="brand"><img src="/get/icon.png" alt="" width="36" height="36">CloseFeed<a href="/support.html">Support</a></p>
+ <h1>Your Instagram, without the Reels feed.</h1>
+ <p class="lede">Log in with the account you already have. Friends, stories and messages stay. The Reels feed, the Explore grid and suggested posts go.</p>
+ <a class="get" href="https://apps.apple.com/app/apple-store/id6847911862?pt=129425240&amp;ct=site_get&amp;mt=8">Download on the App Store</a>
+ <p class="note">Free. For iPhone with iOS 17 or later. Independent app, not made by or connected to Instagram or Meta.</p>
+</section>
+<section class="demo" aria-label="CloseFeed demo">
+ <p class="scene" id="scene" aria-hidden="true">No Reels tab.</p>
+ <video id="demo" src="/get/demo.mp4" poster="/get/demo.jpg" width="584" height="1242" muted loop playsinline preload="metadata" aria-label="CloseFeed on an iPhone: a home feed with friends' posts, search with no Explore grid, a 20 minute daily limit, and messages that stay open. Names and messages are examples."></video>
+</section>
+<section class="facts">
+ <div><h2>Nothing new to join</h2><p>What you like, post or send goes through Instagram as usual, so your friends see it in whichever app they use.</p></div>
+ <div><h2>You choose when to stop</h2><p>Set a daily limit from 10 to 90 minutes. Messages stay open after your time is up.</p></div>
+ <div><h2>Your login stays with you</h2><p>You log in on Instagram's own website. CloseFeed has no server and does not read or store your password.</p></div>
+ <a class="get" href="https://apps.apple.com/app/apple-store/id6847911862?pt=129425240&amp;ct=site_get&amp;mt=8">Download on the App Store</a>
+</section>
+</main>
+<footer>
+ <p>You need an Instagram account, with Instagram set to English. CloseFeed does not send message notifications. It is not made by, endorsed by or connected to Instagram or Meta. Instagram is a trademark of Meta Platforms, Inc.</p>
+ <nav><a href="/privacy.html">Privacy policy</a><a href="/support.html">Support</a></nav>
+</footer>
+<script>
+// Each ad links here with its own ?ct= name. Pass it to the App Store link so installs are counted per ad. Nothing is stored or sent.
+var ct = new URLSearchParams(location.search).get("ct");
+if (["cf_r1_demo", "cf_r1_still"].indexOf(ct) > -1)
+  document.querySelectorAll(".get").forEach(function (a) { a.href = a.href.replace("ct=site_get", "ct=" + ct); });
+var video = document.getElementById("demo"), scene = document.getElementById("scene");
+var scenes = [[14.2, "Messages stay open."], [10.4, "Set a daily limit."], [7.4, "Search stays. No Explore grid."], [3.1, "Posts from people you follow."], [0, "No Reels tab."]];
+video.addEventListener("timeupdate", function () {
+  var now = scenes.find(function (s) { return video.currentTime >= s[0]; })[1];
+  if (scene.textContent !== now) scene.textContent = now;
+});
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) video.controls = true;
+else { var p = video.play(); if (p) p.catch(function () { video.controls = true; }); }
+</script>
 </body></html>
