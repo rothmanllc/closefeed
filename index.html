@@ -34,7 +34,11 @@ footer a{color:var(--ink);padding:.6rem 0}
  main{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:auto 1fr}
  .hero,.facts,footer{padding-left:max(2.5rem,calc(50vw - 34rem))}
  .hero{padding-top:3rem}
- .demo{grid-column:2;grid-row:1/span 2;padding-top:3rem}
+ .demo{grid-column:2;grid-row:1/span 2;padding:0 1.5rem}
+ .stage{position:sticky;top:0;height:100%;max-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+ .demo video{width:min(17.5rem,calc((100svh - 9rem)*.47))}
+ .facts{padding-bottom:4rem}
+ .facts .get{display:none}
 }
 </style></head><body>
 <main>
@@ -46,8 +50,10 @@ footer a{color:var(--ink);padding:.6rem 0}
  <p class="note">Free. For iPhone with iOS 17 or later. Independent app, not made by or connected to Instagram or Meta.</p>
 </section>
 <section class="demo" aria-label="CloseFeed demo">
+ <div class="stage">
  <p class="scene" id="scene" aria-hidden="true">No Reels tab.</p>
  <video id="demo" src="/get/demo.mp4" poster="/get/demo.jpg" width="584" height="1242" muted loop playsinline preload="metadata" aria-label="CloseFeed on an iPhone: a home feed with friends' posts, search with no Explore grid, a 20 minute daily limit, and messages that stay open. Names and messages are examples."></video>
+ </div>
 </section>
 <section class="facts">
  <div><h2>Nothing new to join</h2><p>What you like, post or send goes through Instagram as usual, so your friends see it in whichever app they use.</p></div>
